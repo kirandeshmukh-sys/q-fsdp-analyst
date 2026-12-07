@@ -10,3 +10,12 @@ nav a[aria-current="page"]{color:#163b57;text-decoration:underline;text-underlin
 .photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 215px), 1fr)); gap: 24px 16px; }
 .photo-grid img { aspect-ratio: 4 / 3; object-fit: contain; background: #f7f8fa; }
 @media (max-width: 640px) { .tribute .intro, .tribute .honour { grid-template-columns: 1fr; } }
+
+.mumbai-heading { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0 1rem; margin-bottom: 1rem; }
+.mumbai-heading h2 { margin-bottom: .35rem; }
+#mumbai-controls button { width: 44px; height: 44px; font-size: 1.15rem; }
+#mumbai-controls button:disabled { opacity: .4; cursor: default; }
+#mumbai-photos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+#mumbai-photos a { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+#mumbai-photos img { width: 100%; height: auto; aspect-ratio: 4 / 3; max-height: 65vh; object-fit: contain; background: #f7f8fa; }
+#mumbai-photos a:focus-visible { outline-offset: -4px; }
